@@ -1,0 +1,4 @@
+google-generativeai
+python-dotenv
+pandas
+# mcp (opcional, si se usara el SDK oficial de MCP directamente en el script)
